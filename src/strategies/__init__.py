@@ -1,0 +1,1 @@
+"""QUANTIX FINTECH."""

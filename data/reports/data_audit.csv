@@ -1,0 +1,17 @@
+,valor
+primera vela (rótulo original),2020-01-02 01:00:00+00:00
+última vela,2026-12-10 03:10:00+00:00
+registros,491839
+columnas ausentes,ninguna; real_volume existe pero es siempre 0
+duplicados de hora,0
+nulos,0
+orden cronológico,True
+velas fuera de la rejilla de 5 min,0
+OHLC inconsistente,0
+tick_volume = 0,12
+spread = 0,818
+velas planas (high=low),5
+huecos no programados (>5 min),85
+velas faltantes en huecos menores de 1 h,61
+|retorno| M5 > 1 %,63
+mayor |retorno| M5 (%),2.88

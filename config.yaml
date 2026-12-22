@@ -1,0 +1,22 @@
+# QUANTIX FINTECH - configuracion central
+project: {name: QUANTIX FINTECH, version: 1.0.0, seed: 42}
+instrument:
+  symbol: XAUUSD
+  timeframe: M5
+  bar_minutes: 5
+  point: 0.01              # deducido de los datos: precios con 2 decimales, spread en puntos
+data:
+  # Fuente de SOLO LECTURA. La variable de entorno QUANTIX_RAW_PATH tiene prioridad.
+  raw_path: null
+  time_column: time_utc
+  # La fuente rotula las horas como +00:00, pero son hora de SERVIDOR (Nueva York + 7 h).
+  # Evidencia: seccion 4 del notebook.
+  server_minus_newyork_hours: 7
+costs:
+  spread: historical       # spread de cada vela; 0 se trata como faltante
+  commission_usd_per_oz: 0.0      # SUPUESTO: por verificar con el contrato de la cuenta
+  slippage_spread_fraction: 0.25  # SUPUESTO: por cada ejecucion a mercado (entrada, SL, cierre por tiempo)
+features:
+  min_bars: 1500           # velas necesarias para que las variables converjan
+  swing_k: 5               # velas de confirmacion de un swing
+split: {train: 0.70, validation: 0.15, test: 0.15}
