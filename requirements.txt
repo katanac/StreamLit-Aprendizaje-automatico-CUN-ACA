@@ -9,10 +9,17 @@ numba==0.68.1
 joblib==1.6.0
 PyYAML==6.0.3
 tzdata
-# --- notebook y pruebas
+
+# --- Visualización
 matplotlib==3.11.2
+
+# --- Notebook y pruebas
 pyarrow==27.0.0
 nbformat==5.11.1
 nbclient==0.11.0
 ipykernel==7.4.0
 pytest==9.1.1
+
+# --- Aplicación Streamlit
+streamlit
+plotly
