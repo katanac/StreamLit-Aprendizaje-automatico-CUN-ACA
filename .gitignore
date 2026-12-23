@@ -6,5 +6,6 @@ venv/
 .streamlit/secrets.toml
 data/processed/*.parquet
 data/processed/*.csv
+!data/processed/demo_candles_m5.csv
 *.log
 QUANTIX_FINTECH_ACA1_DELIVERY.zip
