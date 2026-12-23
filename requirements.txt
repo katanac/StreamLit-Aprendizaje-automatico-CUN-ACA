@@ -23,4 +23,3 @@ pytest==9.1.1
 # --- Aplicación Streamlit
 streamlit
 plotly
-MetaTrader5
